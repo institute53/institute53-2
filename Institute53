@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Institute 53: Advancing p53 Cancer Therapeutics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Institute 53 is a nonprofit cancer research and teaching institute in Richmond, Virginia, focused on advancing safe, effective p53-targeted cancer therapies and training scientists worldwide.">
+
+  <style>
+    :root {
+      /* Approximate colors based on your description */
+      --primary: #4f7dac;        /* Pearl Blue (approx.) */
+      --primary-light: #6f97c2;
+      --accent: #2e7d32;         /* Dark Grass Green (approx.) */
+      --bg: #f7f9fc;
+      --text: #222;
+      --muted: #555;
+      --max-width: 1100px;
+      --radius: 6px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: white;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid #dde3ec;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .logo-img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: contain;
+      background: #e5edf6;
+    }
+
+    .logo-text {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+
+    .logo-text span {
+      display: block;
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      font-weight: 500;
+    }
+
+    .hero {
+      background: radial-gradient(circle at top left, #e3f2fd, #ffffff);
+      border-bottom: 1px solid #dde3ec;
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 3rem 1rem 3.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.2fr);
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 3vw + 1rem, 3rem);
+      margin-bottom: 1rem;
+      color: #10375c;
+    }
+
+    .hero p {
+      margin-bottom: 1.25rem;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .hero-highlights span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+      text-decoration: none;
+    }
+
+    .btn-outline {
+      background: white;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: #e3f2fd;
+      text-decoration: none;
+    }
+
+    .hero-panel {
+      background: white;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+      border: 1px solid #e3e8f0;
+    }
+
+    .hero-panel h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-panel ul {
+      list-style: none;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .hero-panel li {
+      margin-bottom: 0.35rem;
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .hero-panel li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    main {
+      padding: 2.5rem 0 3rem;
+    }
+
+    section {
+      padding: 2.5rem 1rem;
+    }
+
+    .section-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    h2.section-title {
+      font-size: 1.6rem;
+      margin-bottom: 1.25rem;
+      color: #10375c;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      border: 1px solid #e3e8f0;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .list {
+      list-style: disc;
+      padding-left: 1.3rem;
+    }
+
+    .list li + li {
+      margin-top: 0.35rem;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: #e3f2fd;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .highlight-box {
+      border-left: 3px solid var(--accent);
+      padding-left: 0.9rem;
+      margin: 0.75rem 0 0.25rem;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .badge {
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid #c5d1e0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: #f5f7fb;
+    }
+
+    footer {
+      border-top: 1px solid #dde3ec;
+      background: #f6f8fc;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 850px) {
+      .hero-inner,
+      .two-column {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        display: none; /* Simple: hide desktop menu on small screens */
+      }
+
+      .hero-inner {
+        padding-top: 2.25rem;
+      }
+
+      header {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo-wrap">
+      <!-- Replace src with your exported logo file path -->
+      <img src="logo.png" alt="Institute 53 logo" class="logo-img" />
+      <div class="logo-text">
+        Institute 53
+        <span>Advancing p53 Cancer Therapeutics</span>
+      </div>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#news">News &amp; Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <h1>Advancing p53 Cancer Therapeutics for Patients Worldwide</h1>
+      <p>
+        Institute 53 is a nonprofit research and teaching institute in Richmond, Virginia,
+        dedicated to reducing the global burden of cancer by accelerating safe, effective
+        tumor specific therapies that restore or leverage the p53 pathway, and by delivering
+        rigorous, accessible education to empower scientists to translate these advances
+        into efficient therapy worldwide.
+      </p>
+      <div class="hero-highlights">
+        <span><span class="dot"></span> Focus on p53 mutant cancers</span>
+        <span><span class="dot"></span> Independent nonprofit institute</span>
+        <span><span class="dot"></span> Global education &amp; training</span>
+        <span><span class="dot"></span> Bench to bedside collaborations</span>
+      </div>
+      <div class="button-row">
+        <a href="#about" class="btn btn-primary">Learn More</a>
+        <a href="#support" class="btn btn-outline">Contact Us About Giving</a>
+      </div>
+    </div>
+    <aside class="hero-panel" aria-label="Key focus areas">
+      <h2>Our Focus Areas</h2>
+      <ul>
+        <li>Therapies targeting cancers with p53 mutations (&gt;50% of human cancers).</li>
+        <li>Strategies that restore, mimic, or harness p53 tumor suppressor function.</li>
+        <li>Preclinical and translational research to enable safe, tumor specific treatment.</li>
+        <li>Education programs that equip scientists and clinicians worldwide.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<main>
+  <!-- About -->
+  <section id="about">
+    <div class="section-inner">
+      <h2 class="section-title">About Institute 53</h2>
+      <div class="two-column">
+        <div>
+          <span class="pill">Our Mission</span>
+          <p>
+            Our mission is to reduce the global burden of cancer by accelerating safe,
+            effective tumor specific therapies that restore or leverage the p53 pathway,
+            and by delivering rigorous, accessible education to empower scientists to
+            translate these advances into efficient therapy worldwide.
+          </p>
+          <div class="highlight-box">
+            <strong>Vision:</strong> A future in which people everywhere benefit from
+            precise, p53 informed cancer therapies that are both effective and widely accessible.
+          </div>
+          <h3 style="margin-top:1.25rem;">Our Values</h3>
+          <ul class="list muted">
+            <li><strong>Scientific rigor</strong> – Designing and sharing reproducible, mechanistically grounded research.</li>
+            <li><strong>Patient centered impact</strong> – Focusing on therapies that can truly improve patients’ lives.</li>
+            <li><strong>Collaboration</strong> – Partnering with labs, clinicians, and institutions across disciplines and borders.</li>
+            <li><strong>Education</strong> – Equipping current and future scientists to accelerate translation of p53 biology into therapy.</li>
+            <li><strong>Equity</strong> – Working toward global access to emerging p53 targeted treatments and knowledge.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Who We Serve</h3>
+          <p class="muted">
+            Institute 53 sits at the intersection of cancer biology, translational research,
+            and education. Our work is relevant to:
+          </p>
+          <div class="badge-list" style="margin-top:0.5rem;">
+            <span class="badge">Patients &amp; Families</span>
+            <span class="badge">Researchers</span>
+            <span class="badge">Clinicians &amp; Hospitals</span>
+            <span class="badge">Students &amp; Trainees</span>
+            <span class="badge">Donors &amp; Foundations</span>
+            <span class="badge">General Public</span>
+          </div>
+          <div class="card" style="margin-top:1rem;">
+            <h3>Our Organization</h3>
+            <p class="muted">
+              Institute 53: Advancing p53 Cancer Therapeutics is an independent,
+              registered 501(c)(3) nonprofit based in Richmond, Virginia, USA.
+            </p>
+            <p class="muted" style="margin-top:0.4rem;">
+              We collaborate with academic centers, hospitals, and research groups
+              to move p53 focused discoveries toward clinical benefit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research" style="background: var(--bg);">
+    <div class="section-inner">
+      <h2 class="section-title">Research</h2>
+      <div class="two-column">
+        <div>
+          <span class="pill">Scientific Programs</span>
+          <p>
+            We focus on general oncology with a unifying theme: cancers driven by
+            alterations in the p53 pathway. More than half of all human cancers
+            harbor p53 mutations or pathway disruption. By centering our work on
+            this critical tumor suppressor, we aim to unlock therapies that can
+            benefit millions of patients worldwide.
+          </p>
+          <div class="card-grid">
+            <div class="card">
+              <h3>p53 Pathway Restoration</h3>
+              <p class="muted">
+                Exploring strategies to restore or reactivate p53 function in
+                tumor cells, including small molecules, biologics, and gene based
+                approaches.
+              </p>
+            </div>
+            <div class="card">
+              <h3>p53 Directed Vulnerabilities</h3>
+              <p class="muted">
+                Identifying synthetic lethal interactions and selective
+                vulnerabilities in p53 mutant cancers to enable tumor specific therapies.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Translational &amp; Preclinical Models</h3>
+              <p class="muted">
+                Developing and applying laboratory models that more accurately
+                reflect human p53 mutant tumors to de risk clinical translation.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Global Impact &amp; Access</h3>
+              <p class="muted">
+                Studying how p53 targeted strategies can be implemented in
+                diverse health systems and resource settings to broaden access.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3>Selected Research Themes</h3>
+          <ul class="list muted">
+            <li>
+              <strong>Mechanistic studies of p53 mutations</strong> – Clarifying how
+              specific variants alter tumor behavior and therapeutic response.
+            </li>
+            <li>
+              <strong>Combination strategies</strong> – Pairing p53 directed agents
+              with immunotherapies, DNA damaging agents, or targeted drugs.
+            </li>
+            <li>
+              <strong>Biomarkers &amp; patient selection</strong> – Defining who is
+              most likely to benefit from emerging p53 focused treatments.
+            </li>
+          </ul>
+          <p class="muted" style="margin-top:0.75rem;">
+            We welcome collaboration inquiries from investigators and institutions
+            working on p53 biology, drug discovery, clinical trials, or implementation
+            science.
+          </p>
+          <p class="muted" style="margin-top:0.5rem;">
+            To learn more about current projects or potential partnerships,
+            please <a href="#contact">contact us</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="section-inner">
+      <h2 class="section-title">Education &amp; Training</h2>
+      <div class="split">
+        <div>
+          <span class="pill">Training the Next Generation</span>
+          <p>
+            Institute 53 is committed to rigorous, accessible education that helps
+            scientists, clinicians, and trainees translate p53 science into real world
+            cancer therapeutics.
+          </p>
+          <ul class="list muted">
+            <li>
+              <strong>Research based Training</strong> – Opportunities for students
+              and early career scientists to engage with p53 focused projects.
+            </li>
+            <li>
+              <strong>Workshops &amp; Short Courses</strong> – Focused programs on p53
+              biology, experimental design, and translational strategies.
+            </li>
+            <li>
+              <strong>Seminars &amp; Case Discussions</strong> – Sessions that connect
+              laboratory discoveries to clinical decision making.
+            </li>
+            <li>
+              <strong>Open Educational Resources</strong> – Accessible materials
+              designed to support learners worldwide.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Audiences We Support</h3>
+          <p class="muted">
+            Our educational efforts reach:
+          </p>
+          <div class="badge-list">
+            <span class="badge">Students &amp; Trainees</span>
+            <span class="badge">Academic &amp; Industry Scientists</span>
+            <span class="badge">Clinicians &amp; Hospitals</span>
+            <span class="badge">Patient Advocates</span>
+            <span class="badge">Global Partners</span>
+          </div>
+          <p class="muted" style="margin-top:0.75rem;">
+            As our programs develop, we will share specific offerings, application
+            details, and schedules here.
+          </p>
+          <p class="muted" style="margin-top:0.4rem;">
+            For current opportunities or to explore co developed educational
+            initiatives, please <a href="#contact">get in touch</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support -->
+  <section id="support" style="background: var(--bg);">
+    <div class="section-inner">
+      <h2 class="section-title">Support Our Work</h2>
+      <div class="two-column">
+        <div>
+          <span class="pill">Nonprofit Impact</span>
+          <p>
+            As a nonprofit institute, Institute 53 relies on philanthropic support
+            to accelerate p53 focused research and to expand our educational reach.
+          </p>
+          <p class="muted">
+            Your support helps us:
+          </p>
+          <ul class="list muted">
+            <li>Advance high impact projects in p53 mutant cancers.</li>
+            <li>Develop safer, more tumor specific therapeutic strategies.</li>
+            <li>Provide training and mentorship for scientists and clinicians.</li>
+            <li>Create educational resources accessible to a global audience.</li>
+          </ul>
+          <div class="button-row" style="margin-top:1rem;">
+            <!-- No live donation link yet; invite conversation instead -->
+            <a href="#contact" class="btn btn-primary">Contact Us About Giving</a>
+          </div>
+          <p class="muted" style="margin-top:0.6rem;font-size:0.85rem;">
+            Institute 53: Advancing p53 Cancer Therapeutics is a registered
+            501(c)(3) nonprofit organization (EIN 41-3612025). Contributions may
+            be tax deductible as allowed by law. Please consult your tax advisor.
+          </p>
+        </div>
+        <div>
+          <h3>Other Ways to Get Involved</h3>
+          <ul class="list muted">
+            <li><strong>Research partnerships</strong> – Collaborate on p53 biology, preclinical models, or translational studies.</li>
+            <li><strong>Educational collaborations</strong> – Co develop courses, workshops, or seminars focused on p53 and cancer therapeutics.</li>
+            <li><strong>Advisory roles</strong> – Share expertise in oncology, drug development, regulation, or global health.</li>
+            <li><strong>Spread the word</strong> – Introduce Institute 53 to potential partners, trainees, or supporters.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News & Events -->
+  <section id="news">
+    <div class="section-inner">
+      <h2 class="section-title">News &amp; Events</h2>
+      <div class="split">
+        <div>
+          <h3>Latest News</h3>
+          <ul class="list muted">
+            <li>
+              <strong>[Date]</strong> – Institute 53 launches its mission to advance
+              p53 targeted cancer therapeutics from Richmond, Virginia.
+            </li>
+            <li>
+              <strong>[Date]</strong> – Early collaborations established with
+              partners exploring p53 mutant tumor biology and therapy.
+            </li>
+          </ul>
+          <p class="muted" style="margin-top:0.5rem;">
+            As our work grows, we will post publications, grants, and key milestones here.
+          </p>
+        </div>
+        <div>
+          <h3>Upcoming Events</h3>
+          <ul class="list muted">
+            <li>
+              <strong>[Event Name]</strong> – [Date]. Introductory virtual session
+              on Institute 53’s focus and opportunities for collaboration.
+            </li>
+            <li>
+              <strong>[Seminar/Workshop]</strong> – [Date]. Educational event on
+              p53 mutant cancers and translational challenges.
+            </li>
+          </ul>
+          <p class="muted" style="margin-top:0.5rem;">
+            To receive updates about future events and educational offerings,
+            please <a href="#contact">contact us</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background: var(--bg);">
+    <div class="section-inner">
+      <h2 class="section-title">Contact</h2>
+      <div class="split">
+        <div>
+          <p>
+            We welcome inquiries from prospective collaborators, trainees,
+            donors, and members of the public who share our interest in p53 mutant
+            cancers and tumor specific therapies.
+          </p>
+          <p class="muted" style="margin-top:0.75rem;">
+            <strong>Location:</strong><br />
+            Richmond, Virginia, USA
+          </p>
+          <p class="muted" style="margin-top:0.5rem;">
+            <strong>Phone:</strong> <a href="tel:+18046511141">804-651-1141</a><br />
+            <strong>Email:</strong> <a href="mailto:info@institute53.org">info@institute53.org</a>
+          </p>
+          <p class="muted" style="margin-top:0.5rem;font-size:0.9rem;">
+            For media or speaking requests, collaboration proposals, or questions
+            about support, please reach out via email or phone.
+          </p>
+        </div>
+        <div>
+          <h3>Send Us a Message</h3>
+          <p class="muted">
+            This simple form can be wired to your email or a database by your
+            web administrator. Until then, messages will not be sent automatically.
+          </p>
+          <form style="margin-top:0.75rem;">
+            <div style="margin-bottom:0.5rem;">
+              <label for="name" style="display:block;font-size:0.9rem;">Name</label>
+              <input id="name" type="text" style="width:100%;padding:0.45rem;border-radius:4px;border:1px solid #c5d1e0;" />
+            </div>
+            <div style="margin-bottom:0.5rem;">
+              <label for="email" style="display:block;font-size:0.9rem;">Email</label>
+              <input id="email" type="email" style="width:100%;padding:0.45rem;border-radius:4px;border:1px solid #c5d1e0;" />
+            </div>
+            <div style="margin-bottom:0.5rem;">
+              <label for="message" style="display:block;font-size:0.9rem;">Message</label>
+              <textarea id="message" rows="4" style="width:100%;padding:0.45rem;border-radius:4px;border:1px solid #c5d1e0;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit (not yet active)</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      © <span id="year"></span> Institute 53: Advancing p53 Cancer Therapeutics. All rights reserved.
+    </div>
+    <div class="footer-links">
+      <span>Registered 501(c)(3) nonprofit, EIN 41-3612025</span>
+      <span>•</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Set current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
